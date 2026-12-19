@@ -42,3 +42,20 @@ Typescript comes with type safety and is well supported as the [docs](https://de
 ### Authentication
 
 Neon comes with [Neon Auth](https://neon.com/docs/auth/overview) which is a convinient integration for now.
+
+
+### Company privacy policies 
+
+##### Meta Privacy Policy
+
+Latest version: https://mbasic.facebook.com/privacy/policy/printable/version/26776488768644674/
+
+How to find it:
+   1. Visit https://www.facebook.com/privacy/policy/
+   2. Click **View printable version**
+
+The ID in the URL changes whenever Meta publishes a new version.
+
+###### Note
+
+Meta picks the policy variant by IP. This one is the UK version of the privacy policy.
