@@ -46,16 +46,23 @@ Neon comes with [Neon Auth](https://neon.com/docs/auth/overview) which is a conv
 
 ### Company privacy policies 
 
-##### Meta Privacy Policy
+##### Meta privacy policy
 
 Latest version: https://mbasic.facebook.com/privacy/policy/printable/version/26776488768644674/
 
 How to find it:
    1. Visit https://www.facebook.com/privacy/policy/
-   2. Click **View printable version**
+   2. Click on **View printable version**
 
 The ID in the URL changes whenever Meta publishes a new version.
 
 **Note**
 
 Meta picks the policy variant by IP. This one is the UK version of the privacy policy.
+
+
+### Calling the APIs
+
+I'm going to use `client.chat.completions.create` and `client.embeddings.create` with the OpenAI python package and have separate `.env` and `.env.local` files for the base url and model names. This will also change the embeddings dimension for which will be done manually.
+
+It's **3072** by default for Gemini embedding models and **1024** for Qwen3-embedding 0.6b.
