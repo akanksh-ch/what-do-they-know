@@ -56,6 +56,6 @@ How to find it:
 
 The ID in the URL changes whenever Meta publishes a new version.
 
-###### Note
+**Note**
 
 Meta picks the policy variant by IP. This one is the UK version of the privacy policy.
